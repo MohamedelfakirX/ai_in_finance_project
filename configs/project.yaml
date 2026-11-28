@@ -1,0 +1,57 @@
+
+# Study parameters
+study:
+  start: "2006-01-01"
+  end: "2026-10-31"
+  train_end: "2017-12"
+  validation_end: "2021-12"
+  horizons_months: [3, 6]
+
+  # FRED Treasury yield series
+  tenors:
+    3M: DGS3MO
+    6M: DGS6MO
+    1Y: DGS1
+    2Y: DGS2
+    3Y: DGS3
+    5Y: DGS5
+    7Y: DGS7
+    10Y: DGS10
+    20Y: DGS20
+    30Y: DGS30
+
+  maturities_months: [3, 6, 12, 24, 36, 60, 84, 120, 240, 360]
+  nelson_siegel_lambda: 0.0609
+
+# Feature engineering
+features:
+  factor_lags: [1, 3, 6, 12]
+  feature_vol_window: 6
+
+# Model parameters
+models:
+  refit_every_months: 6
+  xgboost:
+    n_estimators: 140
+    max_depth: 2
+    learning_rate: 0.035
+    subsample: 0.85
+    colsample_bytree: 0.85
+    reg_lambda: 6.0
+  gru:
+    sequence_length: 12
+    hidden_size: 16
+    max_epochs: 75
+    patience: 12
+    learning_rate: 0.003
+    weight_decay: 0.01
+    dropout: 0.15
+    batch_size: 32
+    seed: 2026
+
+# Monetary policy regimes
+regimes:
+  source: DFF
+  lookback_months: 3
+  publication_lag_months: 1
+  change_threshold_pp: 0.20

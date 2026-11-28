@@ -1,0 +1,5 @@
+split,horizon,model,n_months,rmse_bp
+validation,3,DNS-VAR(1),45,42.815195642732675
+validation,3,Random Walk,45,38.73574289693922
+validation,6,DNS-VAR(1),42,70.15922245623
+validation,6,Random Walk,42,61.2940220809268

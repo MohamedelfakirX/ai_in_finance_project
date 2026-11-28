@@ -1,6 +1,6 @@
 # Project Title
 
-⚠️ Replace this title with the **name of your project**
+⚠️ Replace this title with the **Yield Curve Forecasting: Are Some Maturities More Predictable Than Others?**
 
 ---
 
@@ -8,13 +8,13 @@
 
 Fill in the following information.
 
-- **Project Title:** [Insert project title]
+- **Project Title:** Yield Curve Forecasting: Are Some Maturities More Predictable Than Others?
 - **Group Name:** [Insert group name]
 - **Group Members:**  
   - Student 1 – [Name]  
   - Student 2 – [Name]  
   - Student 3 – [Name]
-
+  - Student 4 – Paul Dailly
 - **Course Name:** AI In Finance
 - **Instructor:** Nicolas De Roux & Mohamed EL FAKIR
 - **Submission Date:** [Insert date]

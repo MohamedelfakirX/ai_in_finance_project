@@ -1,0 +1,3 @@
+horizon,input_factors,sequence_length_months,gru_layers,hidden_units,dropout,output_factors,trainable_parameters,max_epochs,epochs_run,best_epoch,train_sequences,internal_validation_sequences,purge_months
+3,3,12,1,16,0.15,3,1059,75,41,29,149,26,3
+6,3,12,1,16,0.15,3,1059,75,14,2,143,26,6

@@ -1,0 +1,481 @@
+split,horizon,regime,tenor,model,n_months,rmse_bp
+test,3,Easing,10Y,DNS-VAR(1),12,22.29738539760067
+test,3,Easing,10Y,GRU-NS,12,23.602277602505865
+test,3,Easing,10Y,Random Walk,12,24.53229164455154
+test,3,Easing,10Y,XGBoost,12,23.979070409598727
+test,3,Easing,1Y,DNS-VAR(1),12,33.085290446703645
+test,3,Easing,1Y,GRU-NS,12,52.84037260593068
+test,3,Easing,1Y,Random Walk,12,21.065374432940896
+test,3,Easing,1Y,XGBoost,12,57.80559265689703
+test,3,Easing,20Y,DNS-VAR(1),12,37.009255134983086
+test,3,Easing,20Y,GRU-NS,12,38.88365427448324
+test,3,Easing,20Y,Random Walk,12,22.425803590209796
+test,3,Easing,20Y,XGBoost,12,41.458965061727156
+test,3,Easing,2Y,DNS-VAR(1),12,45.50400485402731
+test,3,Easing,2Y,GRU-NS,12,57.038434695004305
+test,3,Easing,2Y,Random Walk,12,32.978528368217596
+test,3,Easing,2Y,XGBoost,12,64.98532859393111
+test,3,Easing,30Y,DNS-VAR(1),12,30.177336587578203
+test,3,Easing,30Y,GRU-NS,12,30.56574694260148
+test,3,Easing,30Y,Random Walk,12,22.34763223848709
+test,3,Easing,30Y,XGBoost,12,32.34279225358805
+test,3,Easing,3M,DNS-VAR(1),12,14.59111668882089
+test,3,Easing,3M,GRU-NS,12,50.001859946574044
+test,3,Easing,3M,Random Walk,12,16.11159003119597
+test,3,Easing,3M,XGBoost,12,40.48823346575758
+test,3,Easing,3Y,DNS-VAR(1),12,41.755138168403434
+test,3,Easing,3Y,GRU-NS,12,49.78714863832528
+test,3,Easing,3Y,Random Walk,12,34.782658514457054
+test,3,Easing,3Y,XGBoost,12,56.53342518282874
+test,3,Easing,5Y,DNS-VAR(1),12,30.509659002517537
+test,3,Easing,5Y,GRU-NS,12,32.841274302104715
+test,3,Easing,5Y,Random Walk,12,31.92961008217921
+test,3,Easing,5Y,XGBoost,12,36.851821024986926
+test,3,Easing,6M,DNS-VAR(1),12,25.49342709671485
+test,3,Easing,6M,GRU-NS,12,55.20476987117519
+test,3,Easing,6M,Random Walk,12,15.019431857874421
+test,3,Easing,6M,XGBoost,12,52.84088330509902
+test,3,Easing,7Y,DNS-VAR(1),12,25.586858613809234
+test,3,Easing,7Y,GRU-NS,12,26.855031704072214
+test,3,Easing,7Y,Random Walk,12,28.109903355697718
+test,3,Easing,7Y,XGBoost,12,28.697854652058787
+test,3,Stable,10Y,DNS-VAR(1),24,46.75143019929345
+test,3,Stable,10Y,GRU-NS,24,47.09758418971501
+test,3,Stable,10Y,Random Walk,24,51.122402134485036
+test,3,Stable,10Y,XGBoost,24,41.8698370119898
+test,3,Stable,1Y,DNS-VAR(1),24,55.64936542753082
+test,3,Stable,1Y,GRU-NS,24,73.82933489099136
+test,3,Stable,1Y,Random Walk,24,58.303444723846866
+test,3,Stable,1Y,XGBoost,24,62.74013689168264
+test,3,Stable,20Y,DNS-VAR(1),24,56.19630061582522
+test,3,Stable,20Y,GRU-NS,24,57.230850067242834
+test,3,Stable,20Y,Random Walk,24,46.16456072212392
+test,3,Stable,20Y,XGBoost,24,50.527572739889216
+test,3,Stable,2Y,DNS-VAR(1),24,67.05368732639452
+test,3,Stable,2Y,GRU-NS,24,79.78755356845731
+test,3,Stable,2Y,Random Walk,24,61.36265150724828
+test,3,Stable,2Y,XGBoost,24,68.10420150801203
+test,3,Stable,30Y,DNS-VAR(1),24,46.276113164989546
+test,3,Stable,30Y,GRU-NS,24,45.705017611865536
+test,3,Stable,30Y,Random Walk,24,42.90541923813354
+test,3,Stable,30Y,XGBoost,24,40.553434667533956
+test,3,Stable,3M,DNS-VAR(1),24,27.01576775004867
+test,3,Stable,3M,GRU-NS,24,51.36259796512073
+test,3,Stable,3M,Random Walk,24,46.67574316494597
+test,3,Stable,3M,XGBoost,24,41.96422906436521
+test,3,Stable,3Y,DNS-VAR(1),24,65.35150993750763
+test,3,Stable,3Y,GRU-NS,24,74.44499501782464
+test,3,Stable,3Y,Random Walk,24,60.684292311382634
+test,3,Stable,3Y,XGBoost,24,63.51264117604488
+test,3,Stable,5Y,DNS-VAR(1),24,57.024372460260345
+test,3,Stable,5Y,GRU-NS,24,60.56914902564736
+test,3,Stable,5Y,Random Walk,24,58.08040403899866
+test,3,Stable,5Y,XGBoost,24,52.57924032644894
+test,3,Stable,6M,DNS-VAR(1),24,42.84481235298601
+test,3,Stable,6M,GRU-NS,24,64.96693234626079
+test,3,Stable,6M,Random Walk,24,54.06939984871294
+test,3,Stable,6M,XGBoost,24,55.425928426404106
+test,3,Stable,7Y,DNS-VAR(1),24,52.475113694752864
+test,3,Stable,7Y,GRU-NS,24,54.109652828543055
+test,3,Stable,7Y,Random Walk,24,55.03521599848592
+test,3,Stable,7Y,XGBoost,24,47.622228686472305
+test,3,Tightening,10Y,DNS-VAR(1),19,56.79578075739934
+test,3,Tightening,10Y,GRU-NS,19,60.29102958371699
+test,3,Tightening,10Y,Random Walk,19,61.692787260748716
+test,3,Tightening,10Y,XGBoost,19,58.773626842587866
+test,3,Tightening,1Y,DNS-VAR(1),19,88.87809439748436
+test,3,Tightening,1Y,GRU-NS,19,100.4923431792718
+test,3,Tightening,1Y,Random Walk,19,76.93743185896338
+test,3,Tightening,1Y,XGBoost,19,82.02491585369994
+test,3,Tightening,20Y,DNS-VAR(1),19,67.4869961727016
+test,3,Tightening,20Y,GRU-NS,19,80.34609486355185
+test,3,Tightening,20Y,Random Walk,19,57.894641148246286
+test,3,Tightening,20Y,XGBoost,19,72.94213615238327
+test,3,Tightening,2Y,DNS-VAR(1),19,75.81407698717632
+test,3,Tightening,2Y,GRU-NS,19,85.23776564133878
+test,3,Tightening,2Y,Random Walk,19,71.12849750904861
+test,3,Tightening,2Y,XGBoost,19,72.09910042180566
+test,3,Tightening,30Y,DNS-VAR(1),19,57.54205515710051
+test,3,Tightening,30Y,GRU-NS,19,66.84702611628408
+test,3,Tightening,30Y,Random Walk,19,56.54341601580898
+test,3,Tightening,30Y,XGBoost,19,61.67843371911754
+test,3,Tightening,3M,DNS-VAR(1),19,67.23105169013017
+test,3,Tightening,3M,GRU-NS,19,79.69591866062478
+test,3,Tightening,3M,Random Walk,19,93.42320234739391
+test,3,Tightening,3M,XGBoost,19,67.97280903916729
+test,3,Tightening,3Y,DNS-VAR(1),19,69.84253292016226
+test,3,Tightening,3Y,GRU-NS,19,77.1113191959017
+test,3,Tightening,3Y,Random Walk,19,68.72025672398588
+test,3,Tightening,3Y,XGBoost,19,68.62805350089182
+test,3,Tightening,5Y,DNS-VAR(1),19,62.71041743397222
+test,3,Tightening,5Y,GRU-NS,19,66.77252531531089
+test,3,Tightening,5Y,Random Walk,19,65.062722773773
+test,3,Tightening,5Y,XGBoost,19,63.235406865935715
+test,3,Tightening,6M,DNS-VAR(1),19,87.09928028652733
+test,3,Tightening,6M,GRU-NS,19,99.71347142545135
+test,3,Tightening,6M,Random Walk,19,84.61180706459852
+test,3,Tightening,6M,XGBoost,19,83.76384346364128
+test,3,Tightening,7Y,DNS-VAR(1),19,59.70053877612901
+test,3,Tightening,7Y,GRU-NS,19,64.38908536634106
+test,3,Tightening,7Y,Random Walk,19,63.14978018047335
+test,3,Tightening,7Y,XGBoost,19,61.27184416318767
+test,6,Easing,10Y,DNS-VAR(1),12,48.141633380192125
+test,6,Easing,10Y,GRU-NS,12,55.13380269917835
+test,6,Easing,10Y,Random Walk,12,44.673817835506306
+test,6,Easing,10Y,XGBoost,12,61.16166528149927
+test,6,Easing,1Y,DNS-VAR(1),12,70.82781839968429
+test,6,Easing,1Y,GRU-NS,12,108.30393930563122
+test,6,Easing,1Y,Random Walk,12,43.657759905886145
+test,6,Easing,1Y,XGBoost,12,122.90629973604095
+test,6,Easing,20Y,DNS-VAR(1),12,64.7601409745933
+test,6,Easing,20Y,GRU-NS,12,71.67075649911396
+test,6,Easing,20Y,Random Walk,12,39.80891859872608
+test,6,Easing,20Y,XGBoost,12,73.10567119924865
+test,6,Easing,2Y,DNS-VAR(1),12,87.59936030475457
+test,6,Easing,2Y,GRU-NS,12,110.88255804187837
+test,6,Easing,2Y,Random Walk,12,60.89129658662229
+test,6,Easing,2Y,XGBoost,12,127.81027612453973
+test,6,Easing,30Y,DNS-VAR(1),12,56.2481297421245
+test,6,Easing,30Y,GRU-NS,12,61.19797062395331
+test,6,Easing,30Y,Random Walk,12,39.30754804529701
+test,6,Easing,30Y,XGBoost,12,62.15400683976174
+test,6,Easing,3M,DNS-VAR(1),12,37.4497195574826
+test,6,Easing,3M,GRU-NS,12,100.98927953002902
+test,6,Easing,3M,Random Walk,12,24.501700621249412
+test,6,Easing,3M,XGBoost,12,101.95811254403553
+test,6,Easing,3Y,DNS-VAR(1),12,82.81881027113228
+test,6,Easing,3Y,GRU-NS,12,99.66694385065952
+test,6,Easing,3Y,Random Walk,12,63.562960912783154
+test,6,Easing,3Y,XGBoost,12,114.75914580355786
+test,6,Easing,5Y,DNS-VAR(1),12,65.46693335637163
+test,6,Easing,5Y,GRU-NS,12,74.29707664815867
+test,6,Easing,5Y,Random Walk,12,59.415205685637986
+test,6,Easing,5Y,XGBoost,12,86.89697469816106
+test,6,Easing,6M,DNS-VAR(1),12,54.20213251423942
+test,6,Easing,6M,GRU-NS,12,106.09675625715983
+test,6,Easing,6M,Random Walk,12,30.655342111938662
+test,6,Easing,6M,XGBoost,12,114.82444514658019
+test,6,Easing,7Y,DNS-VAR(1),12,55.67323082130553
+test,6,Easing,7Y,GRU-NS,12,62.656065058029874
+test,6,Easing,7Y,Random Walk,12,52.41103573358065
+test,6,Easing,7Y,XGBoost,12,72.2537460497078
+test,6,Stable,10Y,DNS-VAR(1),21,49.298846743155295
+test,6,Stable,10Y,GRU-NS,21,61.82332618884553
+test,6,Stable,10Y,Random Walk,21,56.59210781254457
+test,6,Stable,10Y,XGBoost,21,45.06632493882255
+test,6,Stable,1Y,DNS-VAR(1),21,87.13561134081947
+test,6,Stable,1Y,GRU-NS,21,126.79792578730114
+test,6,Stable,1Y,Random Walk,21,104.4520851646251
+test,6,Stable,1Y,XGBoost,21,95.26025795959083
+test,6,Stable,20Y,DNS-VAR(1),21,63.56385986994291
+test,6,Stable,20Y,GRU-NS,21,73.51262455498417
+test,6,Stable,20Y,Random Walk,21,54.618155014087186
+test,6,Stable,20Y,XGBoost,21,57.600935563097245
+test,6,Stable,2Y,DNS-VAR(1),21,81.44590240910937
+test,6,Stable,2Y,GRU-NS,21,117.09257613879622
+test,6,Stable,2Y,Random Walk,21,84.42438149300348
+test,6,Stable,2Y,XGBoost,21,84.53473037579631
+test,6,Stable,30Y,DNS-VAR(1),21,51.81673594750759
+test,6,Stable,30Y,GRU-NS,21,58.785774052540276
+test,6,Stable,30Y,Random Walk,21,49.862668543567885
+test,6,Stable,30Y,XGBoost,21,47.23359742834204
+test,6,Stable,3M,DNS-VAR(1),21,74.49910564714091
+test,6,Stable,3M,GRU-NS,21,120.02310681039188
+test,6,Stable,3M,Random Walk,21,113.59682255784311
+test,6,Stable,3M,XGBoost,21,90.9004413147663
+test,6,Stable,3Y,DNS-VAR(1),21,74.84102817632508
+test,6,Stable,3Y,GRU-NS,21,105.5046751226063
+test,6,Stable,3Y,Random Walk,21,75.89309523772175
+test,6,Stable,3Y,XGBoost,21,74.41233451071328
+test,6,Stable,5Y,DNS-VAR(1),21,60.17823034510978
+test,6,Stable,5Y,GRU-NS,21,81.5726893781528
+test,6,Stable,5Y,Random Walk,21,65.55768089102546
+test,6,Stable,5Y,XGBoost,21,56.23695258036798
+test,6,Stable,6M,DNS-VAR(1),21,87.47742837436995
+test,6,Stable,6M,GRU-NS,21,130.05016187764556
+test,6,Stable,6M,Random Walk,21,116.50710176596431
+test,6,Stable,6M,XGBoost,21,100.81655142727857
+test,6,Stable,7Y,DNS-VAR(1),21,54.787330165050996
+test,6,Stable,7Y,GRU-NS,21,71.04569118569299
+test,6,Stable,7Y,Random Walk,21,60.753992618161476
+test,6,Stable,7Y,XGBoost,21,50.240355462042416
+test,6,Tightening,10Y,DNS-VAR(1),19,62.27837718548588
+test,6,Tightening,10Y,GRU-NS,19,79.26149303714742
+test,6,Tightening,10Y,Random Walk,19,69.32797718852491
+test,6,Tightening,10Y,XGBoost,19,69.82906615495794
+test,6,Tightening,1Y,DNS-VAR(1),19,127.32998299793121
+test,6,Tightening,1Y,GRU-NS,19,165.2106220714082
+test,6,Tightening,1Y,Random Walk,19,117.82681314003551
+test,6,Tightening,1Y,XGBoost,19,127.06107383791824
+test,6,Tightening,20Y,DNS-VAR(1),19,77.04651854544807
+test,6,Tightening,20Y,GRU-NS,19,100.88687094301135
+test,6,Tightening,20Y,Random Walk,19,66.10876205959867
+test,6,Tightening,20Y,XGBoost,19,93.66595830695783
+test,6,Tightening,2Y,DNS-VAR(1),19,100.73470217660258
+test,6,Tightening,2Y,GRU-NS,19,134.26421589461032
+test,6,Tightening,2Y,Random Walk,19,93.33217417826557
+test,6,Tightening,2Y,XGBoost,19,101.70747047317204
+test,6,Tightening,30Y,DNS-VAR(1),19,64.78505946850241
+test,6,Tightening,30Y,GRU-NS,19,84.41119415880291
+test,6,Tightening,30Y,Random Walk,19,64.91735636865334
+test,6,Tightening,30Y,XGBoost,19,79.38821956900796
+test,6,Tightening,3M,DNS-VAR(1),19,121.01167950877363
+test,6,Tightening,3M,GRU-NS,19,162.50818498237732
+test,6,Tightening,3M,Random Walk,19,154.3811073797227
+test,6,Tightening,3M,XGBoost,19,127.47392980889984
+test,6,Tightening,3Y,DNS-VAR(1),19,84.74237504403358
+test,6,Tightening,3Y,GRU-NS,19,114.42090950126283
+test,6,Tightening,3Y,Random Walk,19,81.1817324538626
+test,6,Tightening,3Y,XGBoost,19,87.7779261400178
+test,6,Tightening,5Y,DNS-VAR(1),19,69.82253613326401
+test,6,Tightening,5Y,GRU-NS,19,92.60278020231286
+test,6,Tightening,5Y,Random Walk,19,72.26959759706777
+test,6,Tightening,5Y,XGBoost,19,74.52323859488831
+test,6,Tightening,6M,DNS-VAR(1),19,132.65418064854066
+test,6,Tightening,6M,GRU-NS,19,173.17753515957503
+test,6,Tightening,6M,Random Walk,19,136.1382810929658
+test,6,Tightening,6M,XGBoost,19,136.0912894147368
+test,6,Tightening,7Y,DNS-VAR(1),19,66.84926390520366
+test,6,Tightening,7Y,GRU-NS,19,87.31257715857677
+test,6,Tightening,7Y,Random Walk,19,70.13483255018225
+test,6,Tightening,7Y,XGBoost,19,73.70935297230815
+validation,3,Easing,10Y,DNS-VAR(1),8,77.78621081255686
+validation,3,Easing,10Y,GRU-NS,8,61.073615220612474
+validation,3,Easing,10Y,Random Walk,8,58.86106522991238
+validation,3,Easing,10Y,XGBoost,8,75.79045727889334
+validation,3,Easing,1Y,DNS-VAR(1),8,70.4254478931015
+validation,3,Easing,1Y,GRU-NS,8,61.01507252906503
+validation,3,Easing,1Y,Random Walk,8,71.7286553617172
+validation,3,Easing,1Y,XGBoost,8,60.508453554991284
+validation,3,Easing,20Y,DNS-VAR(1),8,59.93091092463355
+validation,3,Easing,20Y,GRU-NS,8,48.16634997272771
+validation,3,Easing,20Y,Random Walk,8,53.95947553488636
+validation,3,Easing,20Y,XGBoost,8,62.295564822559435
+validation,3,Easing,2Y,DNS-VAR(1),8,69.51805989181665
+validation,3,Easing,2Y,GRU-NS,8,57.373582585072946
+validation,3,Easing,2Y,Random Walk,8,68.09827457432385
+validation,3,Easing,2Y,XGBoost,8,59.6646811895849
+validation,3,Easing,30Y,DNS-VAR(1),8,51.23452384094389
+validation,3,Easing,30Y,GRU-NS,8,44.35735600754141
+validation,3,Easing,30Y,Random Walk,8,50.24813429372279
+validation,3,Easing,30Y,XGBoost,8,54.94584490789828
+validation,3,Easing,3M,DNS-VAR(1),8,79.3808108144764
+validation,3,Easing,3M,GRU-NS,8,74.00706395512842
+validation,3,Easing,3M,Random Walk,8,74.33959241211913
+validation,3,Easing,3M,XGBoost,8,66.54665018776306
+validation,3,Easing,3Y,DNS-VAR(1),8,72.336717570929
+validation,3,Easing,3Y,GRU-NS,8,58.06589313122414
+validation,3,Easing,3Y,Random Walk,8,66.53006839016477
+validation,3,Easing,3Y,XGBoost,8,62.161233321643685
+validation,3,Easing,5Y,DNS-VAR(1),8,79.83725072755013
+validation,3,Easing,5Y,GRU-NS,8,63.20720461646345
+validation,3,Easing,5Y,Random Walk,8,63.9882801769199
+validation,3,Easing,5Y,XGBoost,8,71.86440525066054
+validation,3,Easing,6M,DNS-VAR(1),8,74.75404990819038
+validation,3,Easing,6M,GRU-NS,8,67.57598424390193
+validation,3,Easing,6M,Random Walk,8,74.82563063549816
+validation,3,Easing,6M,XGBoost,8,63.43495751247893
+validation,3,Easing,7Y,DNS-VAR(1),8,77.93580339414638
+validation,3,Easing,7Y,GRU-NS,8,61.25078787530308
+validation,3,Easing,7Y,Random Walk,8,61.41050398751015
+validation,3,Easing,7Y,XGBoost,8,73.02817443771268
+validation,3,Stable,10Y,DNS-VAR(1),24,46.93207617198604
+validation,3,Stable,10Y,GRU-NS,24,36.50222312209967
+validation,3,Stable,10Y,Random Walk,24,39.24920381358073
+validation,3,Stable,10Y,XGBoost,24,48.12057981711818
+validation,3,Stable,1Y,DNS-VAR(1),24,25.85559862085204
+validation,3,Stable,1Y,GRU-NS,24,20.07222687819975
+validation,3,Stable,1Y,Random Walk,24,26.948252880907393
+validation,3,Stable,1Y,XGBoost,24,31.93694397630785
+validation,3,Stable,20Y,DNS-VAR(1),24,44.07106485957893
+validation,3,Stable,20Y,GRU-NS,24,40.83920235367226
+validation,3,Stable,20Y,Random Walk,24,38.68354516673293
+validation,3,Stable,20Y,XGBoost,24,47.66404612565406
+validation,3,Stable,2Y,DNS-VAR(1),24,30.52217184032732
+validation,3,Stable,2Y,GRU-NS,24,24.07580350772153
+validation,3,Stable,2Y,Random Walk,24,28.93239245782024
+validation,3,Stable,2Y,XGBoost,24,33.348964534171756
+validation,3,Stable,30Y,DNS-VAR(1),24,41.37731008899686
+validation,3,Stable,30Y,GRU-NS,24,41.312295509771275
+validation,3,Stable,30Y,Random Walk,24,36.3770761148648
+validation,3,Stable,30Y,XGBoost,24,47.44044584920826
+validation,3,Stable,3M,DNS-VAR(1),24,30.839843312552595
+validation,3,Stable,3M,GRU-NS,24,29.733586983344214
+validation,3,Stable,3M,Random Walk,24,29.889379384657687
+validation,3,Stable,3M,XGBoost,24,34.13079527818926
+validation,3,Stable,3Y,DNS-VAR(1),24,34.20230724836011
+validation,3,Stable,3Y,GRU-NS,24,26.02265600286806
+validation,3,Stable,3Y,Random Walk,24,30.523215208537035
+validation,3,Stable,3Y,XGBoost,24,33.76571617251199
+validation,3,Stable,5Y,DNS-VAR(1),24,41.68767100671138
+validation,3,Stable,5Y,GRU-NS,24,30.81947473213499
+validation,3,Stable,5Y,Random Walk,24,34.131485952611754
+validation,3,Stable,5Y,XGBoost,24,39.81769763600622
+validation,3,Stable,6M,DNS-VAR(1),24,25.72669591411312
+validation,3,Stable,6M,GRU-NS,24,22.058832684333105
+validation,3,Stable,6M,Random Walk,24,27.38688859046728
+validation,3,Stable,6M,XGBoost,24,31.026233920282483
+validation,3,Stable,7Y,DNS-VAR(1),24,44.22217278800356
+validation,3,Stable,7Y,GRU-NS,24,33.99806359475435
+validation,3,Stable,7Y,Random Walk,24,37.44718502994139
+validation,3,Stable,7Y,XGBoost,24,43.79251845332948
+validation,3,Tightening,10Y,DNS-VAR(1),13,30.6295841227963
+validation,3,Tightening,10Y,GRU-NS,13,23.58417771609874
+validation,3,Tightening,10Y,Random Walk,13,23.81660700500323
+validation,3,Tightening,10Y,XGBoost,13,30.769444490523163
+validation,3,Tightening,1Y,DNS-VAR(1),13,16.70397152042917
+validation,3,Tightening,1Y,GRU-NS,13,40.59478995890872
+validation,3,Tightening,1Y,Random Walk,13,21.5674255801161
+validation,3,Tightening,1Y,XGBoost,13,20.17458363770046
+validation,3,Tightening,20Y,DNS-VAR(1),13,25.025537519495394
+validation,3,Tightening,20Y,GRU-NS,13,21.035347548852794
+validation,3,Tightening,20Y,Random Walk,13,22.257237370900615
+validation,3,Tightening,20Y,XGBoost,13,23.824418586929557
+validation,3,Tightening,2Y,DNS-VAR(1),13,23.750923903280448
+validation,3,Tightening,2Y,GRU-NS,13,33.806300750161626
+validation,3,Tightening,2Y,Random Walk,13,26.09155477868712
+validation,3,Tightening,2Y,XGBoost,13,25.19922080668266
+validation,3,Tightening,30Y,DNS-VAR(1),13,19.83687431588299
+validation,3,Tightening,30Y,GRU-NS,13,22.16554258553555
+validation,3,Tightening,30Y,Random Walk,13,20.441285523326403
+validation,3,Tightening,30Y,XGBoost,13,19.921922605967904
+validation,3,Tightening,3M,DNS-VAR(1),13,9.089754446977686
+validation,3,Tightening,3M,GRU-NS,13,35.5060283344561
+validation,3,Tightening,3M,Random Walk,13,22.491023850553223
+validation,3,Tightening,3M,XGBoost,13,20.17334591527184
+validation,3,Tightening,3Y,DNS-VAR(1),13,28.093501609825665
+validation,3,Tightening,3Y,GRU-NS,13,29.57248099129439
+validation,3,Tightening,3Y,Random Walk,13,27.286232087601643
+validation,3,Tightening,3Y,XGBoost,13,30.979983704341002
+validation,3,Tightening,5Y,DNS-VAR(1),13,32.928199797102465
+validation,3,Tightening,5Y,GRU-NS,13,26.567195211760534
+validation,3,Tightening,5Y,Random Walk,13,25.893272069430285
+validation,3,Tightening,5Y,XGBoost,13,36.06424169427239
+validation,3,Tightening,6M,DNS-VAR(1),13,11.582806847973762
+validation,3,Tightening,6M,GRU-NS,13,39.99923940080521
+validation,3,Tightening,6M,Random Walk,13,20.537020980883057
+validation,3,Tightening,6M,XGBoost,13,21.493662056994783
+validation,3,Tightening,7Y,DNS-VAR(1),13,32.68369429105946
+validation,3,Tightening,7Y,GRU-NS,13,25.93898392019006
+validation,3,Tightening,7Y,Random Walk,13,25.150317324806487
+validation,3,Tightening,7Y,XGBoost,13,34.281950592549
+validation,6,Easing,10Y,DNS-VAR(1),8,118.09485268004163
+validation,6,Easing,10Y,GRU-NS,8,84.2541448557867
+validation,6,Easing,10Y,Random Walk,8,86.7150505967678
+validation,6,Easing,10Y,XGBoost,8,99.23337662674841
+validation,6,Easing,1Y,DNS-VAR(1),8,117.27016254602098
+validation,6,Easing,1Y,GRU-NS,8,92.22242904213256
+validation,6,Easing,1Y,Random Walk,8,113.28503872974578
+validation,6,Easing,1Y,XGBoost,8,71.30015576457504
+validation,6,Easing,20Y,DNS-VAR(1),8,92.68216343115455
+validation,6,Easing,20Y,GRU-NS,8,64.80677798911168
+validation,6,Easing,20Y,Random Walk,8,74.49412728531021
+validation,6,Easing,20Y,XGBoost,8,81.26978370396222
+validation,6,Easing,2Y,DNS-VAR(1),8,116.92626305319966
+validation,6,Easing,2Y,GRU-NS,8,87.22051948494227
+validation,6,Easing,2Y,Random Walk,8,107.9015755213982
+validation,6,Easing,2Y,XGBoost,8,72.39526902819723
+validation,6,Easing,30Y,DNS-VAR(1),8,80.4305474794984
+validation,6,Easing,30Y,GRU-NS,8,57.6737240220871
+validation,6,Easing,30Y,Random Walk,8,69.21795287351397
+validation,6,Easing,30Y,XGBoost,8,71.3787335692746
+validation,6,Easing,3M,DNS-VAR(1),8,127.99678001087267
+validation,6,Easing,3M,GRU-NS,8,109.70416533622016
+validation,6,Easing,3M,Random Walk,8,119.42623246171671
+validation,6,Easing,3M,XGBoost,8,82.68487426233932
+validation,6,Easing,3Y,DNS-VAR(1),8,120.72200203678803
+validation,6,Easing,3Y,GRU-NS,8,88.07513980818548
+validation,6,Easing,3Y,Random Walk,8,104.64224768228175
+validation,6,Easing,3Y,XGBoost,8,79.94318586954003
+validation,6,Easing,5Y,DNS-VAR(1),8,126.27625583618575
+validation,6,Easing,5Y,GRU-NS,8,91.3274783077924
+validation,6,Easing,5Y,Random Walk,8,97.84107010862054
+validation,6,Easing,5Y,XGBoost,8,94.6035150000878
+validation,6,Easing,6M,DNS-VAR(1),8,121.96564456269996
+validation,6,Easing,6M,GRU-NS,8,100.8308658838756
+validation,6,Easing,6M,Random Walk,8,118.12440476040504
+validation,6,Easing,6M,XGBoost,8,76.198661371922
+validation,6,Easing,7Y,DNS-VAR(1),8,120.98569072545861
+validation,6,Easing,7Y,GRU-NS,8,86.42439291800243
+validation,6,Easing,7Y,Random Walk,8,91.5921666956296
+validation,6,Easing,7Y,XGBoost,8,96.06391573544592
+validation,6,Stable,10Y,DNS-VAR(1),21,69.64538908279569
+validation,6,Stable,10Y,GRU-NS,21,51.30063087759095
+validation,6,Stable,10Y,Random Walk,21,57.267542540006275
+validation,6,Stable,10Y,XGBoost,21,69.9790718178348
+validation,6,Stable,1Y,DNS-VAR(1),21,43.32385912608872
+validation,6,Stable,1Y,GRU-NS,21,28.327724323616977
+validation,6,Stable,1Y,Random Walk,21,44.01352605950217
+validation,6,Stable,1Y,XGBoost,21,42.334853814825436
+validation,6,Stable,20Y,DNS-VAR(1),21,67.43715106853426
+validation,6,Stable,20Y,GRU-NS,21,60.391015727511174
+validation,6,Stable,20Y,Random Walk,21,57.919895422162895
+validation,6,Stable,20Y,XGBoost,21,72.43114738695061
+validation,6,Stable,2Y,DNS-VAR(1),21,48.6822955134722
+validation,6,Stable,2Y,GRU-NS,21,32.10662310946655
+validation,6,Stable,2Y,Random Walk,21,43.239642305026834
+validation,6,Stable,2Y,XGBoost,21,44.82875951767977
+validation,6,Stable,30Y,DNS-VAR(1),21,64.20487755828594
+validation,6,Stable,30Y,GRU-NS,21,60.451835686773734
+validation,6,Stable,30Y,Random Walk,21,54.95149376192303
+validation,6,Stable,30Y,XGBoost,21,71.05760640351635
+validation,6,Stable,3M,DNS-VAR(1),21,45.33704451569724
+validation,6,Stable,3M,GRU-NS,21,37.43984782687779
+validation,6,Stable,3M,Random Walk,21,45.50562497935727
+validation,6,Stable,3M,XGBoost,21,43.16412645541623
+validation,6,Stable,3Y,DNS-VAR(1),21,53.71623209113226
+validation,6,Stable,3Y,GRU-NS,21,34.743394899635035
+validation,6,Stable,3Y,Random Walk,21,45.028562364030996
+validation,6,Stable,3Y,XGBoost,21,47.90835820267747
+validation,6,Stable,5Y,DNS-VAR(1),21,62.25856914500263
+validation,6,Stable,5Y,GRU-NS,21,40.738725274528335
+validation,6,Stable,5Y,Random Walk,21,49.45368203346103
+validation,6,Stable,5Y,XGBoost,21,57.480924020166114
+validation,6,Stable,6M,DNS-VAR(1),21,42.57657993276034
+validation,6,Stable,6M,GRU-NS,21,30.55927338397513
+validation,6,Stable,6M,Random Walk,21,44.85160718041959
+validation,6,Stable,6M,XGBoost,21,41.35913160619786
+validation,6,Stable,7Y,DNS-VAR(1),21,65.37105939607689
+validation,6,Stable,7Y,GRU-NS,21,46.47680536498179
+validation,6,Stable,7Y,Random Walk,21,53.642555956290984
+validation,6,Stable,7Y,XGBoost,21,63.692503576621704
+validation,6,Tightening,10Y,DNS-VAR(1),13,61.444771956957
+validation,6,Tightening,10Y,GRU-NS,13,43.02394910537691
+validation,6,Tightening,10Y,Random Walk,13,46.425291515591915
+validation,6,Tightening,10Y,XGBoost,13,63.15786613969804
+validation,6,Tightening,1Y,DNS-VAR(1),13,36.34809039970317
+validation,6,Tightening,1Y,GRU-NS,13,63.35045688559337
+validation,6,Tightening,1Y,Random Walk,13,42.95256775703959
+validation,6,Tightening,1Y,XGBoost,13,55.97118512640503
+validation,6,Tightening,20Y,DNS-VAR(1),13,51.03665331347762
+validation,6,Tightening,20Y,GRU-NS,13,35.817404992060034
+validation,6,Tightening,20Y,Random Walk,13,40.23010736328624
+validation,6,Tightening,20Y,XGBoost,13,47.41407509474051
+validation,6,Tightening,2Y,DNS-VAR(1),13,50.29013981634765
+validation,6,Tightening,2Y,GRU-NS,13,50.86626999578456
+validation,6,Tightening,2Y,Random Walk,13,50.34037987693225
+validation,6,Tightening,2Y,XGBoost,13,68.04290046416834
+validation,6,Tightening,30Y,DNS-VAR(1),13,40.70252884139671
+validation,6,Tightening,30Y,GRU-NS,13,30.44137440296206
+validation,6,Tightening,30Y,Random Walk,13,35.04283093587046
+validation,6,Tightening,30Y,XGBoost,13,36.318370588805365
+validation,6,Tightening,3M,DNS-VAR(1),13,22.23011354774222
+validation,6,Tightening,3M,GRU-NS,13,68.59416458124032
+validation,6,Tightening,3M,Random Walk,13,38.86267736926642
+validation,6,Tightening,3M,XGBoost,13,47.5420645841178
+validation,6,Tightening,3Y,DNS-VAR(1),13,57.52213633047303
+validation,6,Tightening,3Y,GRU-NS,13,46.17484864020036
+validation,6,Tightening,3Y,Random Walk,13,52.726434765465825
+validation,6,Tightening,3Y,XGBoost,13,73.89146652574912
+validation,6,Tightening,5Y,DNS-VAR(1),13,63.997912577579264
+validation,6,Tightening,5Y,GRU-NS,13,44.96662158176284
+validation,6,Tightening,5Y,Random Walk,13,50.60480366374475
+validation,6,Tightening,5Y,XGBoost,13,75.2705350569426
+validation,6,Tightening,6M,DNS-VAR(1),13,25.7613365054554
+validation,6,Tightening,6M,GRU-NS,13,68.68199922466648
+validation,6,Tightening,6M,Random Walk,13,36.794648440311995
+validation,6,Tightening,6M,XGBoost,13,49.86187655477238
+validation,6,Tightening,7Y,DNS-VAR(1),13,63.660210063931125
+validation,6,Tightening,7Y,GRU-NS,13,44.700990202788695
+validation,6,Tightening,7Y,Random Walk,13,48.68817578774605
+validation,6,Tightening,7Y,XGBoost,13,70.09348816495789
