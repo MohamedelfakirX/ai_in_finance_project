@@ -51,12 +51,12 @@ We address four questions:
 
 ### Dataset Overview
 
-We use daily US Treasury constant-maturity yield series and the Effective Federal Funds Rate from **FRED** and rates are expressed as **percent per year**. The study covers **January 2006 to October 2026**.
+We use daily US Treasury constant-maturity yield series and the Effective Federal Funds Rate from **FRED**. Rates are expressed as **annualized percentages (%)**. The study covers **January 2006 to October 2026**.
 
 | Item | Verified dataset content |
 |---|---|
 | Number of samples | **250 complete monthly yield curves** (January 2006–October 2026) |
-| Original Treasury observations | **5,435 daily dates**, with ten maturity columns |
+| Original Treasury observations | **5,434 daily dates**, with ten maturity columns |
 | Monetary-policy observations | **7,609 daily dates** for DFF |
 | Number of original forecasting variables | **10 Treasury yield maturities**, three Nelson–Siegel factors are estimated from them |
 | Additional analysis series | **1 series DFF**, used for monetary-regime classification |
@@ -102,7 +102,7 @@ The 3-month yield is positively skewed (sample skewness approximately **0.71**),
 
 ### Data Quality
 
-The raw Treasury file contains **223 dates on which all ten yields are missing** and **no dates on which only some maturities are missing**. Such gaps are consistent with non-trading days and market holidays, they are not treated as observations of zero interest rates.
+The raw Treasury file contains **222 dates on which all ten yields are missing** and **no dates on which only some maturities are missing**. Such gaps are consistent with non-trading days and market holidays; they are not treated as observations of zero interest rates.
 
 After selecting one complete curve per month, the final dataset contains **250 consecutive months**, **no missing yields**, and **no duplicate months**. Large market moves are retained rather than removed as statistical outliers, since they can represent genuine economic events.
 
@@ -140,35 +140,39 @@ The factor representation builds on [Nelson and Siegel (1987)](https://doi.org/1
 
 **Chronological evaluation.** We do not shuffle the monthly observations or use random train/test splits:
 
-| Period | Dates | Role |
+| Period | Forecast origins | Number of evaluated origins |
 |---|---|---|
-| Initial training | January 2006 – December 2017 (**144 months**) | Initial model development |
-| Validation | January 2018 – December 2021 (**48 forecast-origin months**) | Compare alternatives before the final test |
-| Test | Forecast origins from January 2022 | Evaluate out-of-sample performance on recent data |
+| Initial training | January 2006 – December 2017 | **144 historical months** initially available |
+| Validation, 3-month horizon | January 2018 – September 2021 | **45** |
+| Validation, 6-month horizon | January 2018 – June 2021 | **42** |
+| Test, 3-month horizon | January 2022 – July 2026 | **55** |
+| Test, 6-month horizon | January 2022 – April 2026 | **52** |
 
-Forecasting uses an **expanding historical window**. At a forecast origin **t**, a historical example with origin **s** is eligible for training only if its target is already known, meaning **s + h ≤ t**. The VAR(1) is re-estimated at each forecast origin; XGBoost and GRU are refitted every **six months**. For the test set, we evaluate only origins for which the actual value at t + h is present by October 2026: **55 origins at h = 3**, and **52 origins at h = 6**.
+Forecasting uses an **expanding historical window**. At a forecast origin **t**, a historical example with origin **s** is eligible for training only if its target is already known, meaning **s + h ≤ t**. The VAR(1) is re-estimated at each forecast origin; XGBoost and GRU are refitted every **six months**. Forecasts are evaluated only when the actual yield curve at **t + h** is available.
 
-**Model settings.** The parameters are defined in `configs/project.yaml`. XGBoost uses **140 trees**, maximum depth **2**, and learning rate **0.035**, with regularization and subsampling. The GRU uses **one recurrent layer with 16 hidden units**, dropout **0.15**, and an output of three factor changes (**1,059 trainable parameters**). It is trained using an MSE loss and AdamW, for at most **75 epochs**. The most recent **15% of eligible training sequences** form an internal chronological validation set. Early stopping has patience **12**. Training and validation losses and the model weights are saved for inspection.
+**Model settings.** The parameters are defined in `configs/project.yaml`. XGBoost uses **140 trees**, maximum depth **2**, and learning rate **0.035**, with regularization and subsampling. The GRU uses **one recurrent layer with 16 hidden units**, dropout **0.15** after the recurrent layer, and an output of three factor changes (**1,059 trainable parameters**). It is trained using an MSE loss and AdamW, for at most **75 epochs**. The most recent **15% of eligible training sequences** form an internal chronological validation set; an additional gap of **h months** separates training targets from this validation block. Early stopping has patience **12**. Training and validation losses and representative trained weights are saved for inspection in `results/tables/` and `results/models/`.
 
 We **did not perform an exhaustive grid search or randomized hyperparameter search**. The models were deliberately kept relatively small given the approximately 250-month sample. The relevant evaluation is the chronological, repeated-origin backtest.
 
-**Evaluation boundary:** The validation/test labels are assigned by **forecast origin**, not by future target month. Consequently, some forecasts made in late 2021 have targets in early 2022. These validation scores should not be interpreted as a perfectly separate, pre-2022 target-date sample. Model fitting at every origin nevertheless enforces the target-availability rule above.
+**Evaluation boundary:** A forecast belongs to the validation set only if **both its origin and its target month are no later than December 2021**. We therefore exclude the last **3 months of 2021** for the 3-month horizon and the last **6 months of 2021** for the 6-month horizon. This prevents validation targets from entering the test period. At each origin, model fitting also enforces the target-availability rule described above.
 
 ### Evaluation Metrics
 
-We use the **Root Mean Squared Error (RMSE)**, expressed in basis points (bp), as our primary evaluation metric :
+We use the **Root Mean Squared Error (RMSE)**, expressed in basis points (bp), as our primary evaluation metric:
 
-\[
-\mathrm{RMSE}_{\mathrm{bp}}=100\sqrt{\frac{1}{n}\sum_{i=1}^{n}(y_i-\hat y_i)^2},
-\]
+$$
+\mathrm{RMSE}_{\mathrm{bp}}=100\sqrt{\frac{1}{n}\sum_{i=1}^{n}(y_i-\hat y_i)^2}
+$$
 
 A lower RMSE means better forecasts. RMSE measures the difference between predicted and actual interest rates. 
 
 This choice is justified by three main reasons:
-  - Sensitivity to large errors: Unlike MAE, RMSE penalizes large forecasting errors more heavily.
-  - Financial interpretation: Unlike MSE, RMSE retains an interpretable unit, expressed here in basis points.
-  - Comparability: RMSE is widely used in empirical research on yield curve forecasting.
-R² was not selected as the primary metric because RMSE directly measures the magnitude of forecasting errors, making the results easier to interpret from a financial perspective.
+
+- **Sensitivity to large errors:** Unlike MAE, RMSE penalizes large forecasting errors more heavily.
+- **Financial interpretation:** Unlike MSE, RMSE retains an interpretable unit, expressed here in basis points.
+- **Comparability:** RMSE is commonly used in empirical research on yield-curve forecasting.
+
+R² was not selected as the primary metric because RMSE directly measures the magnitude of forecasting errors, making the results easier to interpret from a financial perspective. Because the original yields are expressed in percent, the errors are multiplied by **100** to obtain basis points.
 
 Model performance is evaluated at 3- and 6-month forecasting horizons, across 10 maturities, and under different monetary policy regimes.
 
@@ -275,3 +279,55 @@ python -m pytest -q
 ```
 
 Finally, select the Python interpreter or Jupyter kernel from **`.venv`** in VS Code and open the notebooks in numerical order.
+
+---
+
+## 10. Results and Discussion
+
+### Out-of-Sample Forecasting Performance
+
+The table below reports the **overall test RMSE**, pooled across all ten Treasury maturities. Lower values indicate better forecasts. The figures come directly from `results/tables/08_final_rmse_overall.csv`.
+
+| Model | 3-month RMSE (bp) | 6-month RMSE (bp) |
+|---|---:|---:|
+| Random Walk | 56.04 | 81.85 |
+| **Dynamic Nelson–Siegel + VAR(1)** | **56.03** | **78.57** |
+| XGBoost | 58.06 | 89.31 |
+| GRU + Nelson–Siegel | 65.24 | 106.41 |
+
+At the **3-month horizon**, DNS + VAR(1) and Random Walk perform almost identically: their RMSE differs by less than **0.01 bp**. This difference is too small to support a strong claim that one model is better. At the **6-month horizon**, DNS + VAR(1) achieves the lowest RMSE, improving on Random Walk by approximately **3.28 bp (4.0%)**. Neither XGBoost nor GRU outperforms the Random Walk over the full test period.
+
+### Validation Versus Test Performance
+
+The ranking was different during validation:
+
+| Model | Validation RMSE, 3 months (bp) | Validation RMSE, 6 months (bp) |
+|---|---:|---:|
+| Random Walk | 38.74 | 61.29 |
+| DNS + VAR(1) | 42.82 | 70.16 |
+| XGBoost | 42.52 | 63.60 |
+| **GRU + Nelson–Siegel** | **37.94** | **56.80** |
+
+The GRU performs best in validation at both horizons but deteriorates substantially during the later test period. This difference raises questions about **out-of-sample generalization** and illustrates why a chronological test set is necessary, especially with a relatively small financial time-series dataset. The result does not, by itself, establish the exact cause of the deterioration.
+
+### Monetary Policy Regimes
+
+We also compare forecast errors across **Easing**, **Stable** and **Tightening** regimes, defined from lagged changes in the Effective Federal Funds Rate. At the **6-month horizon**, the following test results illustrate the differences:
+
+| Monetary regime | Number of test origins | Random Walk RMSE (bp) | DNS + VAR(1) RMSE (bp) |
+|---|---:|---:|---:|
+| Easing | 12 | 47.54 | 63.99 |
+| Stable | 21 | 81.81 | **69.86** |
+| Tightening | 19 | 97.51 | **94.41** |
+
+Forecast errors are generally higher in tightening periods, and the relative ranking of the models depends on the regime. For example, DNS + VAR(1) performs better than Random Walk during stable and tightening periods at the 6-month horizon, but worse during easing periods. **These are descriptive comparisons, not evidence of a causal effect of monetary policy on forecasting accuracy.** The number of observations also varies across regimes.
+
+### Main Findings and Limitations
+
+Our findings suggest that **greater model complexity does not automatically improve yield-curve forecasts**. The econometric DNS + VAR(1) model provides a competitive and interpretable benchmark, particularly at six months, while the GRU's stronger validation performance does not generalize to the final test sample.
+
+Three limitations should guide the interpretation of these results:
+
+1. The dataset contains only **250 monthly observations**, which limits the amount of information available for training a neural network.
+2. Model hyperparameters were kept relatively simple; **no exhaustive tuning** was performed, and different choices could change the ranking.
+3. Monetary-policy regimes coincide with other changes in market conditions, including volatility and macroeconomic uncertainty. Their association with forecast errors should therefore be interpreted cautiously.

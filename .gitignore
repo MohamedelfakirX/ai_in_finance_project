@@ -1,14 +1,11 @@
-# Python virtual environment
+# Virtual environment
 .venv/
 
 # Python temporary files
 __pycache__/
 *.pyc
 *.egg-info/
+.pytest_cache/
 
-# Jupyter notebooks
-notebooks/
-.ipynb_checkpoints/
-
-# Secrets
+# Environment variables and secrets
 .env
