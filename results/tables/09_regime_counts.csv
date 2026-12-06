@@ -1,0 +1,13 @@
+split,horizon,regime,n_months
+test,3,Easing,12
+test,3,Stable,24
+test,3,Tightening,19
+test,6,Easing,12
+test,6,Stable,21
+test,6,Tightening,19
+validation,3,Easing,8
+validation,3,Stable,24
+validation,3,Tightening,13
+validation,6,Easing,8
+validation,6,Stable,21
+validation,6,Tightening,13

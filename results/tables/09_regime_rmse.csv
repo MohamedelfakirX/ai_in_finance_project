@@ -1,0 +1,49 @@
+split,horizon,regime,model,n_months,rmse_bp
+test,3,Easing,DNS-VAR(1),12,31.834909466545056
+test,3,Easing,GRU-NS,12,43.44538385525673
+test,3,Easing,Random Walk,12,25.768520847473305
+test,3,Easing,XGBoost,12,45.51217971308857
+test,3,Stable,DNS-VAR(1),24,52.83939254983759
+test,3,Stable,GRU-NS,24,61.965053102570465
+test,3,Stable,Random Walk,24,53.79323842268655
+test,3,Stable,XGBoost,24,53.314675083306916
+test,3,Tightening,DNS-VAR(1),19,70.15658382254963
+test,3,Tightening,GRU-NS,19,79.2263287500893
+test,3,Tightening,Random Walk,19,70.82666016037805
+test,3,Tightening,XGBoost,19,69.71724339332738
+test,6,Easing,DNS-VAR(1),12,63.9924281458602
+test,6,Easing,GRU-NS,12,87.62477055295513
+test,6,Easing,Random Walk,12,47.53603895993018
+test,6,Easing,XGBoost,12,96.90778798311598
+test,6,Stable,DNS-VAR(1),21,69.86303181854252
+test,6,Stable,GRU-NS,21,98.29639025200122
+test,6,Stable,Random Walk,21,81.81477337777783
+test,6,Stable,XGBoost,21,73.11035664405986
+test,6,Tightening,DNS-VAR(1),19,94.4131929308364
+test,6,Tightening,GRU-NS,19,124.33724239103093
+test,6,Tightening,Random Walk,19,97.51126790489934
+test,6,Tightening,XGBoost,19,99.95149504938219
+validation,3,Easing,DNS-VAR(1),8,71.85398203210961
+validation,3,Easing,GRU-NS,8,60.16156802299445
+validation,3,Easing,Random Walk,8,64.88509073739515
+validation,3,Easing,XGBoost,8,65.32931978403427
+validation,3,Stable,DNS-VAR(1),24,37.3273283200546
+validation,3,Stable,GRU-NS,24,31.373655157012735
+validation,3,Stable,Random Walk,24,33.26534733522759
+validation,3,Stable,XGBoost,24,39.67501091011956
+validation,3,Tightening,DNS-VAR(1),13,24.412291335694853
+validation,3,Tightening,GRU-NS,13,30.650626561813233
+validation,3,Tightening,Random Walk,13,23.667569502461504
+validation,3,Tightening,XGBoost,13,26.940381659451162
+validation,6,Easing,DNS-VAR(1),8,115.25854358859785
+validation,6,Easing,GRU-NS,8,87.46788834966004
+validation,6,Easing,Random Walk,8,99.73176525059606
+validation,6,Easing,XGBoost,8,83.1166589355758
+validation,6,Stable,DNS-VAR(1),21,57.1581925237782
+validation,6,Stable,GRU-NS,21,43.736713660178424
+validation,6,Stable,Random Walk,21,49.89388740116368
+validation,6,Stable,XGBoost,21,56.766279218488144
+validation,6,Tightening,DNS-VAR(1),13,49.49964990725261
+validation,6,Tightening,GRU-NS,13,51.22104103203502
+validation,6,Tightening,Random Walk,13,44.672655549521046
+validation,6,Tightening,XGBoost,13,60.086436470609364
